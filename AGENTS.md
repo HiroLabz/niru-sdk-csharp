@@ -46,4 +46,5 @@ dotnet build src/Hiro.Agent -c Release
 dotnet run --project tests/Hiro.Agent.Tests
 ```
 
-CI (`.github/workflows/build.yml`) runs the same on the `local-runner` self-hosted runner group.
+CI (`.github/workflows/build.yml`) runs the same on GitHub's `windows-latest` runner. It is meant
+to move to the self-hosted `local-runner` group once that group serves this repository.
