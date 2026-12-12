@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README rewritten in the same order as the Python SDK's, with an example for every area (voice,
+  events, skills, connectors, chat settings, routines). The README tests now run each example.
+
 ## 0.1.0 (2026-12-10)
 
 First release of the C# server SDK, at parity with `hiro_agent_sdk` 0.1.0 and `@hiro/agent-server`:
